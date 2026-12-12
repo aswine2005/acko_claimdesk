@@ -1,0 +1,327 @@
+[
+  {
+    "policy_number": "MP-1001",
+    "customer": {
+      "customer_id": "CUS-001",
+      "full_name": "Arjun Mehta",
+      "email": "arjun.mehta@example.com",
+      "phone": "+91 98400 11001",
+      "address": "12/4 Lake View Residency, Teynampet, Chennai 600018"
+    },
+    "vehicle": {
+      "registration_number": "TN 09 AB 1234",
+      "make": "Maruti Suzuki",
+      "model": "Baleno",
+      "variant": "Zeta",
+      "year": 2021,
+      "first_registration_date": "2021-06-15"
+    },
+    "idv_inr": 650000,
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "zero_dep_addon": true,
+    "ncb_percent": 20,
+    "base_od_premium_inr": 12000,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1002",
+    "customer": {
+      "customer_id": "CUS-002",
+      "full_name": "Priya Nair",
+      "email": "priya.nair@example.com",
+      "phone": "+91 99010 22002",
+      "address": "48 Palm Grove, Indiranagar, Bengaluru 560038"
+    },
+    "vehicle": {
+      "registration_number": "KA 01 MJ 4821",
+      "make": "Hyundai",
+      "model": "Creta",
+      "variant": "SX",
+      "year": 2020,
+      "first_registration_date": "2020-09-10"
+    },
+    "idv_inr": 920000,
+    "start_date": "2026-02-01",
+    "end_date": "2027-01-31",
+    "zero_dep_addon": true,
+    "ncb_percent": 25,
+    "base_od_premium_inr": 15000,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1003",
+    "customer": {
+      "customer_id": "CUS-003",
+      "full_name": "Rohan Patel",
+      "email": "rohan.patel@example.com",
+      "phone": "+91 97250 33003",
+      "address": "7 Sunrise Avenue, Satellite, Ahmedabad 380015"
+    },
+    "vehicle": {
+      "registration_number": "GJ 01 XY 9034",
+      "make": "Tata",
+      "model": "Nexon",
+      "variant": "XZ",
+      "year": 2022,
+      "first_registration_date": "2022-03-22"
+    },
+    "idv_inr": 780000,
+    "start_date": "2026-03-01",
+    "end_date": "2027-02-28",
+    "zero_dep_addon": false,
+    "ncb_percent": 15,
+    "base_od_premium_inr": 11000,
+    "plan_code": "OD_STANDARD"
+  },
+  {
+    "policy_number": "MP-1004",
+    "customer": {
+      "customer_id": "CUS-004",
+      "full_name": "Sneha Iyer",
+      "email": "sneha.iyer@example.com",
+      "phone": "+91 98410 44004",
+      "address": "22 Besant Nagar 3rd Cross, Chennai 600090"
+    },
+    "vehicle": {
+      "registration_number": "TN 10 CZ 7788",
+      "make": "Honda",
+      "model": "City",
+      "variant": "ZX",
+      "year": 2019,
+      "first_registration_date": "2019-07-05"
+    },
+    "idv_inr": 700000,
+    "start_date": "2026-01-15",
+    "end_date": "2027-01-14",
+    "zero_dep_addon": true,
+    "ncb_percent": 30,
+    "base_od_premium_inr": 14000,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1005",
+    "customer": {
+      "customer_id": "CUS-005",
+      "full_name": "Vikram Singh",
+      "email": "vikram.singh@example.com",
+      "phone": "+91 98100 55005",
+      "address": "B-14 Green Park Extension, New Delhi 110016"
+    },
+    "vehicle": {
+      "registration_number": "DL 3C AB 5521",
+      "make": "Kia",
+      "model": "Seltos",
+      "variant": "HTX",
+      "year": 2023,
+      "first_registration_date": "2023-01-18"
+    },
+    "idv_inr": 1250000,
+    "start_date": "2026-04-01",
+    "end_date": "2027-03-31",
+    "zero_dep_addon": true,
+    "ncb_percent": 10,
+    "base_od_premium_inr": 18000,
+    "plan_code": "OD_PLUS"
+  },
+  {
+    "policy_number": "MP-1006",
+    "customer": {
+      "customer_id": "CUS-006",
+      "full_name": "Ananya Rao",
+      "email": "ananya.rao@example.com",
+      "phone": "+91 98860 66006",
+      "address": "5th Block, Koramangala, Bengaluru 560095"
+    },
+    "vehicle": {
+      "registration_number": "KA 05 MN 3312",
+      "make": "Toyota",
+      "model": "Innova Crysta",
+      "variant": "GX",
+      "year": 2018,
+      "first_registration_date": "2018-11-30"
+    },
+    "idv_inr": 1050000,
+    "start_date": "2026-05-01",
+    "end_date": "2027-04-30",
+    "zero_dep_addon": false,
+    "ncb_percent": 35,
+    "base_od_premium_inr": 16000,
+    "plan_code": "OD_STANDARD"
+  },
+  {
+    "policy_number": "MP-1007",
+    "customer": {
+      "customer_id": "CUS-007",
+      "full_name": "Mohammed Faizan",
+      "email": "mohammed.faizan@example.com",
+      "phone": "+91 98200 77007",
+      "address": "301 Sea Breeze, Andheri West, Mumbai 400058"
+    },
+    "vehicle": {
+      "registration_number": "MH 01 AR 6610",
+      "make": "Skoda",
+      "model": "Kushaq",
+      "variant": "Style",
+      "year": 2022,
+      "first_registration_date": "2022-08-12"
+    },
+    "idv_inr": 880000,
+    "start_date": "2026-06-01",
+    "end_date": "2027-05-31",
+    "zero_dep_addon": true,
+    "ncb_percent": 20,
+    "base_od_premium_inr": 13000,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1008",
+    "customer": {
+      "customer_id": "CUS-008",
+      "full_name": "Kavya Menon",
+      "email": "kavya.menon@example.com",
+      "phone": "+91 98470 88008",
+      "address": "18 Marine Drive, Kochi 682031"
+    },
+    "vehicle": {
+      "registration_number": "KL 07 BC 2045",
+      "make": "Volkswagen",
+      "model": "Virtus",
+      "variant": "Topline",
+      "year": 2023,
+      "first_registration_date": "2023-05-25"
+    },
+    "idv_inr": 980000,
+    "start_date": "2026-07-01",
+    "end_date": "2027-06-30",
+    "zero_dep_addon": true,
+    "ncb_percent": 15,
+    "base_od_premium_inr": 12500,
+    "plan_code": "OD_PLUS"
+  },
+  {
+    "policy_number": "MP-1009",
+    "customer": {
+      "customer_id": "CUS-009",
+      "full_name": "Aditya Kulkarni",
+      "email": "aditya.kulkarni@example.com",
+      "phone": "+91 98220 99009",
+      "address": "Flat 8B, Baner Road, Pune 411045"
+    },
+    "vehicle": {
+      "registration_number": "MH 12 DE 8899",
+      "make": "Mahindra",
+      "model": "XUV700",
+      "variant": "AX7",
+      "year": 2024,
+      "first_registration_date": "2024-02-14"
+    },
+    "idv_inr": 1450000,
+    "start_date": "2026-08-01",
+    "end_date": "2027-07-31",
+    "zero_dep_addon": true,
+    "ncb_percent": 5,
+    "base_od_premium_inr": 21000,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1010",
+    "customer": {
+      "customer_id": "CUS-010",
+      "full_name": "Isha Verma",
+      "email": "isha.verma@example.com",
+      "phone": "+91 98390 10010",
+      "address": "C-22 Gomti Nagar, Lucknow 226010"
+    },
+    "vehicle": {
+      "registration_number": "UP 16 FG 1122",
+      "make": "Maruti Suzuki",
+      "model": "Swift",
+      "variant": "VXi",
+      "year": 2020,
+      "first_registration_date": "2020-12-01"
+    },
+    "idv_inr": 480000,
+    "start_date": "2026-09-01",
+    "end_date": "2027-08-31",
+    "zero_dep_addon": false,
+    "ncb_percent": 25,
+    "base_od_premium_inr": 8000,
+    "plan_code": "OD_STANDARD"
+  },
+  {
+    "policy_number": "MP-1011",
+    "customer": {
+      "customer_id": "CUS-011",
+      "full_name": "Naveen Reddy",
+      "email": "naveen.reddy@example.com",
+      "phone": "+91 99490 11011",
+      "address": "401 Cyber Heights, Madhapur, Hyderabad 500081"
+    },
+    "vehicle": {
+      "registration_number": "TS 09 HJ 4455",
+      "make": "Hyundai",
+      "model": "Verna",
+      "variant": "SX",
+      "year": 2021,
+      "first_registration_date": "2021-04-09"
+    },
+    "idv_inr": 720000,
+    "start_date": "2026-10-01",
+    "end_date": "2027-09-30",
+    "zero_dep_addon": true,
+    "ncb_percent": 20,
+    "base_od_premium_inr": 11500,
+    "plan_code": "ZD_SHIELD"
+  },
+  {
+    "policy_number": "MP-1012",
+    "customer": {
+      "customer_id": "CUS-012",
+      "full_name": "Fatima Sheikh",
+      "email": "fatima.sheikh@example.com",
+      "phone": "+91 98430 12012",
+      "address": "9 Race Course Road, Coimbatore 641018"
+    },
+    "vehicle": {
+      "registration_number": "TN 22 KL 6677",
+      "make": "Renault",
+      "model": "Kiger",
+      "variant": "RXZ",
+      "year": 2022,
+      "first_registration_date": "2022-10-19"
+    },
+    "idv_inr": 610000,
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "zero_dep_addon": false,
+    "ncb_percent": 0,
+    "base_od_premium_inr": 9000,
+    "plan_code": "OD_STANDARD"
+  },
+  {
+    "policy_number": "MP-1013",
+    "customer": {
+      "customer_id": "CUS-001",
+      "full_name": "Arjun Mehta",
+      "email": "arjun.mehta@example.com",
+      "phone": "+91 98400 11001",
+      "address": "12/4 Lake View Residency, Teynampet, Chennai 600018"
+    },
+    "vehicle": {
+      "registration_number": "TN 09 CD 5566",
+      "make": "Maruti Suzuki",
+      "model": "Grand Vitara",
+      "variant": "Zeta",
+      "year": 2024,
+      "first_registration_date": "2024-05-20"
+    },
+    "idv_inr": 1100000,
+    "start_date": "2026-01-01",
+    "end_date": "2026-12-31",
+    "zero_dep_addon": false,
+    "ncb_percent": 0,
+    "base_od_premium_inr": 0,
+    "plan_code": "TP_ONLY"
+  }
+]

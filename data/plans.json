@@ -1,0 +1,50 @@
+[
+  {
+    "plan_code": "ZD_SHIELD",
+    "name": "Zero-Dep Shield",
+    "tagline": "Own damage with zero depreciation on repairs",
+    "description": "Comprehensive own-damage cover with the zero-depreciation add-on. Depreciation is waived for the first two approved claims in a policy year.",
+    "coverage_type": "own_damage",
+    "zero_dep_available": true,
+    "default_zero_dep": true,
+    "default_ncb_percent": 20,
+    "default_base_od_premium_inr": 12000,
+    "sort_order": 1
+  },
+  {
+    "plan_code": "OD_STANDARD",
+    "name": "Standard Own Damage",
+    "tagline": "Everyday own-damage cover with standard depreciation",
+    "description": "Comprehensive own-damage cover. Depreciation applies by part type and vehicle age, as set out in the policy rules.",
+    "coverage_type": "own_damage",
+    "zero_dep_available": false,
+    "default_zero_dep": false,
+    "default_ncb_percent": 20,
+    "default_base_od_premium_inr": 10000,
+    "sort_order": 2
+  },
+  {
+    "plan_code": "OD_PLUS",
+    "name": "Comprehensive Plus",
+    "tagline": "Higher IDV, zero-dep and priority handling",
+    "description": "A comprehensive own-damage product for newer cars. Zero-depreciation is available, and higher-value claims are handled by a senior assessor.",
+    "coverage_type": "own_damage",
+    "zero_dep_available": true,
+    "default_zero_dep": true,
+    "default_ncb_percent": 25,
+    "default_base_od_premium_inr": 15000,
+    "sort_order": 3
+  },
+  {
+    "plan_code": "TP_ONLY",
+    "name": "Third-Party Liability",
+    "tagline": "Mandatory third-party cover only",
+    "description": "Third-party liability cover. Own-damage repairs to the insured car are not covered by this product, which is useful for showing the contrast with own-damage plans.",
+    "coverage_type": "third_party",
+    "zero_dep_available": false,
+    "default_zero_dep": false,
+    "default_ncb_percent": 0,
+    "default_base_od_premium_inr": 0,
+    "sort_order": 4
+  }
+]

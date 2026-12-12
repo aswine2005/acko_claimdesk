@@ -1,0 +1,822 @@
+[
+  {
+    "claim_id": "CL-1001",
+    "policy_number": "MP-1001",
+    "claim_type": "accident",
+    "incident_date": "2026-11-18",
+    "reported_at": "2026-11-19T10:15:00",
+    "description": "Rear bumper and boot lid damaged when another car reversed into mine in the office parking lot. No injuries.",
+    "garage_id": "G-002",
+    "status": "FAST_TRACK_APPROVED",
+    "flags": [],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 14000,
+    "status_updated_at": "2026-11-20T09:30:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "plastic",
+        "description": "Rear bumper replacement",
+        "amount_inr": 12000
+      },
+      {
+        "part_type": "paint",
+        "description": "Bumper and boot lid painting",
+        "amount_inr": 4500
+      },
+      {
+        "part_type": "labour",
+        "description": "Fitting and alignment labour",
+        "amount_inr": 2000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1001.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-arjun.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-balaji.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "rear-damage.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Estimate is under ₹25,000 and the garage is in-network. Fast-track approved.",
+        "created_at": "2026-11-20T09:25:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 18500
+  },
+  {
+    "claim_id": "CL-1002",
+    "policy_number": "MP-1002",
+    "claim_type": "accident",
+    "incident_date": "2026-12-05",
+    "reported_at": "2026-12-06T18:40:00",
+    "description": "Front-left fender and headlamp cracked after a two-wheeler brushed the car at a junction. Vehicle is driveable.",
+    "garage_id": "G-007",
+    "status": "DOCS_PENDING",
+    "flags": [],
+    "missing_documents": [
+      "RC",
+      "PHOTOS"
+    ],
+    "provided_documents": [
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-07T11:20:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Front-left fender repair",
+        "amount_inr": 18000
+      },
+      {
+        "part_type": "glass",
+        "description": "Headlamp assembly replacement",
+        "amount_inr": 11000
+      },
+      {
+        "part_type": "paint",
+        "description": "Fender and bonnet blending",
+        "amount_inr": 3000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-priya.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-whitefield.pdf"
+      }
+    ],
+    "notes": [
+      {
+        "message": "RC copy and damage photos not received yet. Reminder sent to customer.",
+        "created_at": "2026-12-07T11:20:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 32000
+  },
+  {
+    "claim_id": "CL-1003",
+    "policy_number": "MP-1003",
+    "claim_type": "flood",
+    "incident_date": "2026-11-28",
+    "reported_at": "2026-11-29T08:05:00",
+    "description": "Car was parked in a low-lying area during heavy rain. Water entered up to the door sills; upholstery and wiring are wet.",
+    "garage_id": "G-016",
+    "status": "MANUAL_REVIEW",
+    "flags": [],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "PHOTOS",
+      "REPAIR_ESTIMATE"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-01T16:10:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "labour",
+        "description": "Interior strip, dry and refit",
+        "amount_inr": 16000
+      },
+      {
+        "part_type": "plastic",
+        "description": "Door trim and under-dash parts",
+        "amount_inr": 12000
+      },
+      {
+        "part_type": "paint",
+        "description": "Underbody anti-rust treatment",
+        "amount_inr": 8000
+      },
+      {
+        "part_type": "metal",
+        "description": "Seat frame treatment",
+        "amount_inr": 10000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1003.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "flood-damage-1.jpg"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "flood-damage-2.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-baner.pdf"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Customer says water entered through the driver-side door. Awaiting garage inspection notes before approving.",
+        "created_at": "2026-12-01T16:10:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 46000
+  },
+  {
+    "claim_id": "CL-1004",
+    "policy_number": "MP-1004",
+    "claim_type": "accident",
+    "incident_date": "2026-12-02",
+    "reported_at": "2026-12-02T21:30:00",
+    "description": "Major front-end collision with a median barrier. Both airbags deployed, chassis rail bent and the car is not driveable.",
+    "garage_id": "G-003",
+    "status": "SENIOR_REVIEW",
+    "flags": [
+      "TOTAL_LOSS_CANDIDATE",
+      "HIGH_VALUE"
+    ],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-03T10:00:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Chassis rail and apron repair",
+        "amount_inr": 280000
+      },
+      {
+        "part_type": "metal",
+        "description": "Front crossmember replacement",
+        "amount_inr": 120000
+      },
+      {
+        "part_type": "plastic",
+        "description": "Bumper, grille and trim",
+        "amount_inr": 60000
+      },
+      {
+        "part_type": "glass",
+        "description": "Windshield replacement",
+        "amount_inr": 35000
+      },
+      {
+        "part_type": "labour",
+        "description": "Body labour and jig work",
+        "amount_inr": 90000
+      },
+      {
+        "part_type": "paint",
+        "description": "Full front-end paint",
+        "amount_inr": 35000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1004.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-sneha.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-chennai-clinic.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "front-end-1.jpg"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "front-end-2.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Gross estimate is above 75% of IDV. Escalated to senior assessor for total-loss evaluation.",
+        "created_at": "2026-12-03T10:00:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 620000
+  },
+  {
+    "claim_id": "CL-1005",
+    "policy_number": "MP-1005",
+    "claim_type": "glass",
+    "incident_date": "2026-10-14",
+    "reported_at": "2026-10-14T17:45:00",
+    "description": "Windshield cracked after a stone hit on the highway. No other damage to the car.",
+    "garage_id": "G-015",
+    "status": "SETTLED",
+    "flags": [],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "PHOTOS",
+      "REPAIR_ESTIMATE"
+    ],
+    "estimated_payable_inr": 8500,
+    "status_updated_at": "2026-10-18T12:00:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "glass",
+        "description": "OEM windshield replacement",
+        "amount_inr": 8500
+      },
+      {
+        "part_type": "labour",
+        "description": "Fitting and sealing",
+        "amount_inr": 1000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1005.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "windshield.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-connaught.pdf"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Glass claim approved and settled. Customer opted for network garage replacement.",
+        "created_at": "2026-10-18T12:00:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 9500
+  },
+  {
+    "claim_id": "CL-1006",
+    "policy_number": "MP-1006",
+    "claim_type": "accident",
+    "incident_date": "2026-11-21",
+    "reported_at": "2026-11-22T09:10:00",
+    "description": "Driver-side door dented and mirror cracked while reversing out of a basement parking space.",
+    "garage_id": "G-008",
+    "status": "CUSTOMER_CONFIRMATION_PENDING",
+    "flags": [
+      "NCB_ADVISORY"
+    ],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 12000,
+    "status_updated_at": "2026-11-23T14:00:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Driver-side door dent repair",
+        "amount_inr": 8000
+      },
+      {
+        "part_type": "glass",
+        "description": "Mirror glass replacement",
+        "amount_inr": 2500
+      },
+      {
+        "part_type": "paint",
+        "description": "Door repaint",
+        "amount_inr": 4000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1006.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-ananya.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-koramangala.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "door-dent.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Estimated payout is lower than the NCB at stake. Explanation sent to customer for a decision.",
+        "created_at": "2026-11-23T14:00:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 14500
+  },
+  {
+    "claim_id": "CL-1007",
+    "policy_number": "MP-1011",
+    "claim_type": "accident",
+    "incident_date": "2026-09-20",
+    "reported_at": "2026-09-21T13:25:00",
+    "description": "Rear-right quarter panel and tail lamp damaged in a minor collision at a toll plaza.",
+    "garage_id": "G-021",
+    "status": "REJECT_RECOMMENDED",
+    "flags": [
+      "POLICY_INACTIVE"
+    ],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-09-22T10:40:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Quarter panel repair",
+        "amount_inr": 18000
+      },
+      {
+        "part_type": "glass",
+        "description": "Tail lamp replacement",
+        "amount_inr": 6000
+      },
+      {
+        "part_type": "paint",
+        "description": "Quarter panel paint",
+        "amount_inr": 3000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1011.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-naveen.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-madhapur.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "quarter-panel.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Incident date is before the policy start date (2026-10-01). Rejection recommended; do not notify until a human confirms.",
+        "created_at": "2026-09-22T10:40:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 27000
+  },
+  {
+    "claim_id": "CL-1008",
+    "policy_number": "MP-1007",
+    "claim_type": "accident",
+    "incident_date": "2026-12-01",
+    "reported_at": "2026-12-01T23:50:00",
+    "description": "Car hit a road divider late at night. Driver stated at the scene that he had been drinking.",
+    "garage_id": "G-009",
+    "status": "REJECTED",
+    "flags": [
+      "EXCLUSION"
+    ],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-04T11:15:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Front bumper reinforcement",
+        "amount_inr": 22000
+      },
+      {
+        "part_type": "plastic",
+        "description": "Bumper cover and grille",
+        "amount_inr": 18000
+      },
+      {
+        "part_type": "paint",
+        "description": "Front-end paint",
+        "amount_inr": 8000
+      },
+      {
+        "part_type": "labour",
+        "description": "Body labour",
+        "amount_inr": 10000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1007.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-faizan.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-andheri.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "divider-impact.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Customer confirmed alcohol involvement at the scene. M-6 exclusion applies. Rejection approved by senior and communicated.",
+        "created_at": "2026-12-04T11:15:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 58000
+  },
+  {
+    "claim_id": "CL-1009",
+    "policy_number": "MP-1008",
+    "claim_type": "accident",
+    "incident_date": "2026-11-30",
+    "reported_at": "2026-12-01T09:00:00",
+    "description": "Rear-left door and C-pillar damaged when a bus changed lanes and scraped the car.",
+    "garage_id": "G-024",
+    "status": "APPROVED",
+    "flags": [],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 31000,
+    "status_updated_at": "2026-12-02T15:30:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "metal",
+        "description": "Rear-left door skin replacement",
+        "amount_inr": 22000
+      },
+      {
+        "part_type": "metal",
+        "description": "C-pillar repair",
+        "amount_inr": 8000
+      },
+      {
+        "part_type": "paint",
+        "description": "Door and pillar paint",
+        "amount_inr": 6000
+      },
+      {
+        "part_type": "labour",
+        "description": "Fitting labour",
+        "amount_inr": 3000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1008.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-kavya.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-marine-drive.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "rear-door.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Documents verified. Estimate approved and sent for settlement.",
+        "created_at": "2026-12-02T15:30:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 39000
+  },
+  {
+    "claim_id": "CL-1010",
+    "policy_number": "MP-1009",
+    "claim_type": "accident",
+    "incident_date": "2026-10-05",
+    "reported_at": "2026-10-06T12:00:00",
+    "description": "Front bumper, grille and parking sensors damaged after hitting a stray dog on the expressway.",
+    "garage_id": "G-019",
+    "status": "AUTO_CLOSED",
+    "flags": [],
+    "missing_documents": [
+      "DRIVING_LICENCE"
+    ],
+    "provided_documents": [
+      "RC",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-11-05T12:00:00",
+    "reminders_sent": 3,
+    "estimate_lines": [
+      {
+        "part_type": "plastic",
+        "description": "Front bumper assembly",
+        "amount_inr": 65000
+      },
+      {
+        "part_type": "plastic",
+        "description": "Grille and sensor mounts",
+        "amount_inr": 25000
+      },
+      {
+        "part_type": "labour",
+        "description": "Bumper fitting and sensor calibration",
+        "amount_inr": 20000
+      },
+      {
+        "part_type": "paint",
+        "description": "Front bumper paint",
+        "amount_inr": 10000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1009.pdf"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-gachibowli.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "bumper-damage.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Three reminders sent for the driving licence. No response within 15 days; claim auto-closed.",
+        "created_at": "2026-11-05T12:00:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 120000
+  },
+  {
+    "claim_id": "CL-1011",
+    "policy_number": "MP-1010",
+    "claim_type": "accident",
+    "incident_date": "2026-12-10",
+    "reported_at": "2026-12-10T18:30:00",
+    "description": "Left-side mirror and front fender scraped while squeezing past a truck in slow traffic.",
+    "garage_id": "G-013",
+    "status": "SUBMITTED",
+    "flags": [],
+    "missing_documents": [],
+    "provided_documents": [
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-10T18:30:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "plastic",
+        "description": "Mirror housing replacement",
+        "amount_inr": 6500
+      },
+      {
+        "part_type": "metal",
+        "description": "Front fender repair",
+        "amount_inr": 11000
+      },
+      {
+        "part_type": "paint",
+        "description": "Fender and mirror paint",
+        "amount_inr": 4500
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "side-scrape.jpg"
+      }
+    ],
+    "notes": [],
+    "gross_estimate_inr": 22000
+  },
+  {
+    "claim_id": "CL-1012",
+    "policy_number": "MP-1012",
+    "claim_type": "theft",
+    "incident_date": "2026-12-04",
+    "reported_at": "2026-12-06T07:50:00",
+    "description": "Car was not found in the overnight parking spot. Local police were informed the same morning.",
+    "garage_id": null,
+    "status": "DOCS_PENDING",
+    "flags": [
+      "LATE_INTIMATION"
+    ],
+    "missing_documents": [
+      "FIR",
+      "BOTH_KEYS"
+    ],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-06T10:00:00",
+    "reminders_sent": 0,
+    "estimate_lines": [],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1012.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-fatima.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Theft claim: FIR copy and both keys are still pending. Reported more than 7 days after incident date.",
+        "created_at": "2026-12-06T10:00:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 0
+  },
+  {
+    "claim_id": "CL-1013",
+    "policy_number": "MP-1002",
+    "claim_type": "accident",
+    "incident_date": "2026-12-06",
+    "reported_at": "2026-12-06T19:10:00",
+    "description": "Rear bumper scratched in a parking lot one day after the previous claim. Customer says it is a separate incident.",
+    "garage_id": "G-009",
+    "status": "MANUAL_REVIEW",
+    "flags": [
+      "DUPLICATE_SUSPECTED",
+      "LATE_INTIMATION"
+    ],
+    "missing_documents": [],
+    "provided_documents": [
+      "RC",
+      "DRIVING_LICENCE",
+      "REPAIR_ESTIMATE",
+      "PHOTOS"
+    ],
+    "estimated_payable_inr": 0,
+    "status_updated_at": "2026-12-07T09:15:00",
+    "reminders_sent": 0,
+    "estimate_lines": [
+      {
+        "part_type": "plastic",
+        "description": "Rear bumper repair",
+        "amount_inr": 9000
+      },
+      {
+        "part_type": "paint",
+        "description": "Rear bumper paint",
+        "amount_inr": 4000
+      },
+      {
+        "part_type": "labour",
+        "description": "Bumper fitting",
+        "amount_inr": 2000
+      }
+    ],
+    "documents": [
+      {
+        "doc_type": "RC",
+        "file_name": "rc-mp1002.pdf"
+      },
+      {
+        "doc_type": "DRIVING_LICENCE",
+        "file_name": "dl-priya.jpg"
+      },
+      {
+        "doc_type": "REPAIR_ESTIMATE",
+        "file_name": "estimate-andheri-2.pdf"
+      },
+      {
+        "doc_type": "PHOTOS",
+        "file_name": "rear-bumper.jpg"
+      }
+    ],
+    "notes": [
+      {
+        "message": "Possible duplicate of CL-1002 on the same policy (incident one day apart). Checking with the customer.",
+        "created_at": "2026-12-07T09:15:00",
+        "actor": "Demo Ops"
+      }
+    ],
+    "gross_estimate_inr": 15000
+  }
+]

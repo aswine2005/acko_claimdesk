@@ -1,0 +1,31 @@
+{
+  "name": "claimdesk",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "ClaimDesk - car insurance claims platform (customer app, ops app, shared API)",
+  "workspaces": [
+    "shared",
+    "server",
+    "customer-app",
+    "ops-app"
+  ],
+  "scripts": {
+    "setup": "node scripts/setup.mjs",
+    "dev": "concurrently -k -n api,customer,ops -c blue,magenta,green \"npm run dev:server\" \"npm run dev:customer\" \"npm run dev:ops\"",
+    "dev:server": "npm --workspace server run dev",
+    "dev:customer": "npm --workspace customer-app run dev",
+    "dev:ops": "npm --workspace ops-app run dev",
+    "reset": "npm --workspace server run db:reset",
+    "seed:generate": "node scripts/generate-seed.mjs",
+    "test": "npm --workspace server test",
+    "smoke": "node scripts/smoke.mjs",
+    "build": "npm --workspace customer-app run build && npm --workspace ops-app run build"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}

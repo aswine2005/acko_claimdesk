@@ -1,0 +1,53 @@
+# Dependencies
+node_modules/
+**/node_modules/
+
+# Environment / secrets
+.env
+.env.local
+.env.*.local
+server/.env
+server/.env.local
+
+# SQLite runtime files (seed JSON in data/ is committed)
+server/data/*.db
+server/data/*.db-shm
+server/data/*.db-wal
+server/data/test-*.db*
+server/data/*.sqlite
+*.sqlite
+*.sqlite3
+
+# Uploaded claim documents (private runtime data)
+server/storage/uploads/*
+!server/storage/uploads/.gitkeep
+
+# Builds and caches
+customer-app/dist/
+ops-app/dist/
+dist/
+build/
+coverage/
+.nyc_output/
+.cache/
+.turbo/
+*.tsbuildinfo
+
+# Logs / OS
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.DS_Store
+Thumbs.db
+
+# Editors
+.vscode/
+.idea/
+*.swp
+
+# Source briefs and assignment PDFs (kept locally, not part of the code)
+*.pdf
+
+# Local agent / tooling state
+.opencode/
